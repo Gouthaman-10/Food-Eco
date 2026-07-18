@@ -298,7 +298,7 @@ export default function LoginModal({ isOpen, onClose }) {
     checking: { bg:'rgba(245,158,11,0.08)', dot:'#f59e0b', text:'Checking…',       color:'#f59e0b' },
   };
   const sc = statusConfig[status] || statusConfig.checking;
-  const isBlocked = status !== 'online';   // form disabled when offline or still checking
+  // const isBlocked = status !== 'online';   // form disabled when offline or still checking
 
   return (
     <>
