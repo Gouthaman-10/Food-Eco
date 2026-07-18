@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Food-Eco-System/static/css/main.db04e45b.css",
+    "main.js": "/Food-Eco-System/static/js/main.9c3e5f6d.js",
+    "static/media/food-home2.jpg": "/Food-Eco-System/static/media/food-home2.44fb3c86670820df010c.jpg",
+    "static/media/food-home3.jpg": "/Food-Eco-System/static/media/food-home3.91a153d08da609ffccc4.jpg",
+    "static/media/food-home1.jpg": "/Food-Eco-System/static/media/food-home1.1ae84f7b1440933d1d6d.jpg",
+    "static/media/food-home4.jpg": "/Food-Eco-System/static/media/food-home4.53b17c06ea8e37439959.jpg",
+    "index.html": "/Food-Eco-System/index.html",
+    "main.db04e45b.css.map": "/Food-Eco-System/static/css/main.db04e45b.css.map",
+    "main.9c3e5f6d.js.map": "/Food-Eco-System/static/js/main.9c3e5f6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db04e45b.css",
+    "static/js/main.9c3e5f6d.js"
+  ]
+}
