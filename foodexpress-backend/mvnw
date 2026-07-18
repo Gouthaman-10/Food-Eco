@@ -1,0 +1,3 @@
+#!/bin/sh
+# Maven Wrapper Script — auto-downloads Maven if not present
+exec "$(dirname "$0")/.mvn/wrapper/mvnw" "$@" 2>/dev/null || mvn "$@"
