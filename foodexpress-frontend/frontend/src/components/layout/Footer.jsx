@@ -26,7 +26,7 @@ const Footer = () => (
             <ul style={{ listStyle:'none', display:'flex', flexDirection:'column', gap:8 }}>
               {[
                 { label:'Coffee Time!', href:'https://gouthaman-10.github.io/Coffee-Time-/' },
-                { label:'Foodie',       href:'#' },
+                { label:'Foodie',       href:'https://bb-website-demo.vercel.app/' },
               ].map(l => (
                 <li key={l.label}>
                   <a href={l.href} style={{ color:'#9ca3af', fontSize:13, textDecoration:'none', display:'flex', alignItems:'center', gap:8, transition:'color 0.2s' }}
@@ -46,7 +46,7 @@ const Footer = () => (
               { icon:<FaInstagram />, hover:'#e1306c' },
               { icon:<FaYoutube />,   hover:'#ff0000' },
             ].map((s, i) => (
-              <a key={i} href="#" style={{
+              <a key={i} href="/" style={{
                 width:36, height:36, background:'#1c1c24', borderRadius:'50%',
                 display:'flex', alignItems:'center', justifyContent:'center',
                 color:'#9ca3af', fontSize:13, textDecoration:'none', transition:'all 0.2s',
@@ -112,7 +112,7 @@ const Footer = () => (
               { icon:<FaApple style={{ fontSize:18 }} />, top:'Download on', bot:'App Store' },
               { icon:<FaGooglePlay style={{ fontSize:16 }} />, top:'Get it on', bot:'Google Play' },
             ].map((a,i) => (
-              <a key={i} href="#" style={{
+              <a key={i} href="/" style={{
                 display:'flex', alignItems:'center', gap:9, background:'#1c1c24',
                 padding:'9px 14px', borderRadius:12, textDecoration:'none', transition:'background 0.2s',
               }}
@@ -135,7 +135,7 @@ const Footer = () => (
         </p>
         <div style={{ display:'flex', gap:20 }}>
           {['Privacy','Terms','Sitemap'].map(l => (
-            <a key={l} href="#" style={{ color:'#4b5563', fontSize:12, textDecoration:'none', transition:'color 0.2s' }}
+            <a key={l} href="/" style={{ color:'#4b5563', fontSize:12, textDecoration:'none', transition:'color 0.2s' }}
               onMouseEnter={e => e.currentTarget.style.color='var(--primary)'}
               onMouseLeave={e => e.currentTarget.style.color='#4b5563'}>{l}</a>
           ))}

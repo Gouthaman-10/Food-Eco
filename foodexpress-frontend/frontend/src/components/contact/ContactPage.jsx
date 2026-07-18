@@ -90,7 +90,7 @@ const ContactPage = () => {
                   { icon:<FaYoutube/>,   bg:'bg-red-600' },
                   { icon:<FaWhatsapp/>,  bg:'bg-green-500' },
                 ].map((s,i) => (
-                  <a key={i} href="#"
+                  <a key={i} href="/"
                     className={`${s.bg} w-9 h-9 rounded-full flex items-center justify-center text-white text-sm hover:scale-110 transition-transform`}>
                     {s.icon}
                   </a>
